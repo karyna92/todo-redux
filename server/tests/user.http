@@ -1,0 +1,40 @@
+POST http://localhost:5000/api/user/register HTTP/1.1
+Content-Type: application/json
+
+{
+  "email": "adminNani@gmail.com",
+  "password": "qwerty123",
+  "firstName": "Na",
+  "lastName": "Dep"
+}
+###
+POST http://localhost:5000/api/user/login HTTP/1.1
+Content-Type: application/json
+
+{
+  "email": "adminNani@gmail.com",
+  "password": "qwerty123"
+}
+####
+POST http://localhost:5000/api/todo HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODkwZTI3MmRjMmVhN2EwZGFlOGQ1NWMiLCJlbWFpbCI6Im1hcnlAZ21haWwuY29tIiwiaWF0IjoxNzU0MzI1NzUyLCJleHAiOjE3NTQzMjkzNTJ9.6d0LgY71OPT4BMbG38mGccblxuHBTJs6KqdDFxy4-QQ
+
+{ 
+     "title":"eat"
+}
+###
+GET http://localhost:5000/api/todo HTTP/1.1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhlMWIwY2JmZGJhZGQ5N2EzNmYwZmYiLCJlbWFpbCI6ImFkbWluTmFuaUBnbWFpbC5jb20iLCJpYXQiOjE3NTQzMDg5OTIsImV4cCI6MTc1NDMxMjU5Mn0.8lBB4l0VQ8UQgM0f5gXNsCi65a9AwS91R6D-q8iTrjM
+
+###
+POST http://localhost:5000/api/user/refresh HTTP/1.1
+Content-Type: application/json
+
+{
+  "refreshToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhkYzlhNjEwOGEwMTQ2MzJkNjcxNGUiLCJlbWFpbCI6ImpvZTFAZ21haWwuY29tIiwiaWF0IjoxNzU0MTIyNjYyLCJleHAiOjE3NTQxNTg2NjJ9.88GzS0k6JWVsX1iPJOkSSqTcTJfl_yrxKzoSmUrFUXY"
+}
+
+###
+GET http://localhost:5000/api/user HTTP/1.1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhkY2E5ZWM5MjIxNGRhNGNkOTEyNTAiLCJlbWFpbCI6ImpvZTEzQGdtYWlsLmNvbSIsImlhdCI6MTc1NDEyMjkxMCwiZXhwIjoxNzU0MTI2NTEwfQ.v8OHQfuLIc5NS8JYTX9nES9E2o1u-7pP-BThRAa0F-8

@@ -1,0 +1,11 @@
+
+!.gitignore
+
+# Node.js dependencies
+/node_modules
+
+# Environment variables
+.env
+
+firebase-service-account.json
+config/firebase-service-account.json
